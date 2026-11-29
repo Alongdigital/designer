@@ -1,0 +1,407 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | Along Digital</title>
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="dashboard.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Main Dashboard Layout -->
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+
+            <!-- Brand -->
+            <div class="brand">
+                <div class="brand-logo">AD</div>
+
+                <div class="brand-info">
+                    <h2>ALONG DIGITAL</h2>
+                    <span>ADMINISTRATION</span>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="sidebar-nav">
+
+                <p class="nav-heading">MAIN MENU</p>
+
+                <a href="#dashboard" class="nav-link active">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="#section01" class="nav-link">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <span>Untitled 01</span>
+                </a>
+
+                <a href="#section02" class="nav-link">
+                    <i class="fa-solid fa-users"></i>
+                    <span>Untitled 02</span>
+                </a>
+
+                <a href="#section03" class="nav-link">
+                    <i class="fa-solid fa-key"></i>
+                    <span>Untitled 03</span>
+                </a>
+
+                <p class="nav-heading">MANAGEMENT</p>
+
+                <a href="#section04" class="nav-link">
+                    <i class="fa-solid fa-folder"></i>
+                    <span>Untitled 04</span>
+                </a>
+
+                <a href="#section05" class="nav-link">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Untitled 05</span>
+                </a>
+
+                <a href="#section06" class="nav-link">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Untitled 06</span>
+                </a>
+
+            </nav>
+
+            <!-- Sidebar Footer -->
+            <div class="sidebar-footer">
+
+                <div class="admin-mini-profile">
+                    <div class="profile-avatar">A</div>
+
+                    <div class="profile-details">
+                        <h4 id="sidebarAdminName">Administrator</h4>
+                        <span>Authorized Admin</span>
+                    </div>
+                </div>
+
+                <button class="logout-btn" id="logoutBtn">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>Logout</span>
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content" id="dashboard">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <div class="topbar-left">
+
+                    <button class="menu-toggle" id="menuToggle"
+                        aria-label="Toggle navigation">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                    <div>
+                        <p class="topbar-label">ALONG DIGITAL / ADMIN</p>
+                        <h2>Dashboard</h2>
+                    </div>
+
+                </div>
+
+                <div class="topbar-right">
+
+                    <button class="icon-btn" id="notificationBtn"
+                        aria-label="Notifications">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="notification-dot"></span>
+                    </button>
+
+                    <div class="topbar-profile">
+                        <div class="profile-avatar">A</div>
+
+                        <div class="profile-details">
+                            <h4 id="topbarAdminName">Administrator</h4>
+                            <span>Admin Account</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- Dashboard Body -->
+            <section class="dashboard-body">
+
+                <!-- Welcome Section -->
+                <div class="welcome-section">
+
+                    <div>
+                        <p class="welcome-label">ADMINISTRATION PORTAL</p>
+
+                        <h1>
+                            Welcome back,
+                            <span id="welcomeAdminName">Administrator</span>
+                        </h1>
+
+                        <p class="welcome-description">
+                            Manage your administration activities from one place.
+                        </p>
+                    </div>
+
+                    <div class="welcome-date" id="currentDate">
+                        <!-- Date will be added using JavaScript -->
+                    </div>
+
+                </div>
+
+
+                <!-- Statistics -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon purple">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+
+                        <div class="stat-info">
+                            <p>Total Admins</p>
+                            <h2 id="totalAdmins">--</h2>
+                        </div>
+
+                        <span class="stat-label">ADMIN RECORDS</span>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            <i class="fa-solid fa-user-clock"></i>
+                        </div>
+
+                        <div class="stat-info">
+                            <p>Applications</p>
+                            <h2 id="totalApplications">--</h2>
+                        </div>
+
+                        <span class="stat-label">TOTAL APPLICATIONS</span>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-icon green">
+                            <i class="fa-solid fa-key"></i>
+                        </div>
+
+                        <div class="stat-info">
+                            <p>Active Keys</p>
+                            <h2 id="activeKeys">--</h2>
+                        </div>
+
+                        <span class="stat-label">KEY MANAGEMENT</span>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-icon orange">
+                            <i class="fa-solid fa-hourglass-half"></i>
+                        </div>
+
+                        <div class="stat-info">
+                            <p>Pending Requests</p>
+                            <h2 id="pendingRequests">--</h2>
+                        </div>
+
+                        <span class="stat-label">AWAITING REVIEW</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Dashboard Sections -->
+                <div class="section-heading">
+
+                    <div>
+                        <p class="section-subtitle">WORKSPACE</p>
+                        <h2>Administration Modules</h2>
+                    </div>
+
+                    <span class="module-count">06 MODULES</span>
+
+                </div>
+
+
+                <div class="modules-grid">
+
+                    <!-- Module 01 -->
+                    <div class="module-card" id="section01">
+
+                        <div class="module-icon purple">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+
+                        <div class="module-content">
+                            <span>MODULE 01</span>
+                            <h3>Untitled 01</h3>
+                            <p>Module description will be added later.</p>
+                        </div>
+
+                        <i class="fa-solid fa-arrow-right module-arrow"></i>
+
+                    </div>
+
+
+                    <!-- Module 02 -->
+                    <div class="module-card" id="section02">
+
+                        <div class="module-icon blue">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+
+                        <div class="module-content">
+                            <span>MODULE 02</span>
+                            <h3>Untitled 02</h3>
+                            <p>Module description will be added later.</p>
+                        </div>
+
+                        <i class="fa-solid fa-arrow-right module-arrow"></i>
+
+                    </div>
+
+
+                    <!-- Module 03 -->
+                    <div class="module-card" id="section03">
+
+                        <div class="module-icon green">
+                            <i class="fa-solid fa-key"></i>
+                        </div>
+
+                        <div class="module-content">
+                            <span>MODULE 03</span>
+                            <h3>Untitled 03</h3>
+                            <p>Module description will be added later.</p>
+                        </div>
+
+                        <i class="fa-solid fa-arrow-right module-arrow"></i>
+
+                    </div>
+
+
+                    <!-- Module 04 -->
+                    <div class="module-card" id="section04">
+
+                        <div class="module-icon orange">
+                            <i class="fa-solid fa-folder-open"></i>
+                        </div>
+
+                        <div class="module-content">
+                            <span>MODULE 04</span>
+                            <h3>Untitled 04</h3>
+                            <p>Module description will be added later.</p>
+                        </div>
+
+                        <i class="fa-solid fa-arrow-right module-arrow"></i>
+
+                    </div>
+
+
+                    <!-- Module 05 -->
+                    <div class="module-card" id="section05">
+
+                        <div class="module-icon pink">
+                            <i class="fa-solid fa-chart-pie"></i>
+                        </div>
+
+                        <div class="module-content">
+                            <span>MODULE 05</span>
+                            <h3>Untitled 05</h3>
+                            <p>Module description will be added later.</p>
+                        </div>
+
+                        <i class="fa-solid fa-arrow-right module-arrow"></i>
+
+                    </div>
+
+
+                    <!-- Module 06 -->
+                    <div class="module-card" id="section06">
+
+                        <div class="module-icon cyan">
+                            <i class="fa-solid fa-gear"></i>
+                        </div>
+
+                        <div class="module-content">
+                            <span>MODULE 06</span>
+                            <h3>Untitled 06</h3>
+                            <p>Module description will be added later.</p>
+                        </div>
+
+                        <i class="fa-solid fa-arrow-right module-arrow"></i>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Recent Activity -->
+                <div class="activity-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <p class="section-subtitle">SYSTEM OVERVIEW</p>
+                            <h2>Recent Activity</h2>
+                        </div>
+                    </div>
+
+                    <div class="activity-empty">
+
+                        <div class="empty-icon">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                        </div>
+
+                        <h3>No Activity Yet</h3>
+
+                        <p>
+                            Recent administrative activities will appear here.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Footer -->
+                <footer class="dashboard-footer">
+
+                    <p>
+                        © 2026 ALONG DIGITAL. ALL RIGHTS RESERVED.
+                    </p>
+
+                    <span>ADMINISTRATION PORTAL</span>
+
+                </footer>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- Dashboard JavaScript -->
+    <script src="dashboard.js"></script>
+
+</body>
+                  </html>
+                  
