@@ -53,7 +53,7 @@ form.addEventListener("submit", (e) => {
     sessionStorage.setItem("demo_admin_logged_in", "true");
 
     setTimeout(() => {
-      window.location.href = "panel.html";
+      window.location.href = "dashboard.html";
     }, 700);
 
   } else {
