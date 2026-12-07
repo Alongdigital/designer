@@ -1,0 +1,1466 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Along Digital - Professional Cybersecurity, Ethical Hacking and Security Audit Services.">
+
+    <title>Along Digital | Cybersecurity Services</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+<style>
+
+/* =====================================
+   ALONG DIGITAL - CYBERSECURITY WEBSITE
+   PROFESSIONAL WHITE + BLUE THEME
+===================================== */
+
+:root {
+    --primary: #1769e0;
+    --primary-dark: #1053bd;
+    --secondary: #eaf2ff;
+    --dark: #10213d;
+    --text: #53647c;
+    --white: #ffffff;
+    --light: #f5f8fd;
+    --border: #e1e8f2;
+    --shadow: 0 12px 35px rgba(20, 65, 120, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section {
+    padding: 90px 0;
+}
+
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(12px);
+}
+
+.navbar {
+    min-height: 76px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: var(--dark);
+}
+
+.logo span {
+    color: var(--primary);
+    margin-left: 4px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.nav-links .nav-contact {
+    background: var(--primary);
+    color: var(--white);
+    padding: 11px 20px;
+    border-radius: 7px;
+}
+
+.nav-contact:hover {
+    background: var(--primary-dark);
+    color: white !important;
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: var(--secondary);
+    color: var(--primary);
+    font-size: 25px;
+    padding: 5px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    padding: 100px 0;
+    background:
+        radial-gradient(circle at 85% 30%, #e1edff 0, transparent 35%),
+        linear-gradient(110deg, #ffffff, #f5f9ff);
+    overflow: hidden;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-tag,
+.about-tag {
+    display: inline-block;
+    color: var(--primary);
+    background: var(--secondary);
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.12;
+    margin: 25px 0;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: var(--primary);
+    display: block;
+}
+
+.hero-text > p {
+    max-width: 520px;
+    color: var(--text);
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 22px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.primary-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background: var(--white);
+    color: var(--primary);
+    border-color: #cbdcf5;
+}
+
+.secondary-btn:hover {
+    background: var(--secondary);
+}
+
+.hero-note {
+    margin-top: 22px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #26965d;
+}
+
+
+/* HERO VISUAL */
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.security-card {
+    width: 330px;
+    max-width: 100%;
+    padding: 50px 30px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 25px 65px rgba(25, 88, 165, 0.13);
+    transform: rotate(2deg);
+}
+
+.shield-icon {
+    width: 110px;
+    height: 110px;
+    background: var(--secondary);
+    border-radius: 30px;
+    margin: 0 auto 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 55px;
+}
+
+.security-card h2 {
+    font-size: 22px;
+    margin-bottom: 7px;
+}
+
+.security-card p {
+    font-size: 13px;
+    color: var(--text);
+}
+
+.security-line {
+    height: 5px;
+    background: linear-gradient(90deg, var(--primary), #8db8ff);
+    border-radius: 10px;
+    margin: 28px 0;
+}
+
+.security-status {
+    color: #26965d;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    display: inline-block;
+    background: #2bbd76;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+
+/* SECTION HEADING */
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.section-heading > span {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.section-heading h2 {
+    font-size: clamp(28px, 4vw, 39px);
+    margin: 12px 0;
+    letter-spacing: -1px;
+}
+
+.section-heading p {
+    font-size: 14px;
+    color: var(--text);
+}
+
+
+/* SERVICES */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    padding: 30px 25px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+    border-color: #b6d0f7;
+}
+
+.service-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    background: var(--secondary);
+    border-radius: 10px;
+    margin-bottom: 22px;
+}
+
+.service-card h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 13px;
+    color: var(--text);
+    line-height: 1.8;
+}
+
+
+/* PRICING */
+
+.pricing-section {
+    background: var(--light);
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    align-items: stretch;
+}
+
+.price-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 35px 27px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.price-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.price-card.featured {
+    border: 2px solid var(--primary);
+}
+
+.popular-tag {
+    position: absolute;
+    top: -13px;
+    right: 20px;
+    background: var(--primary);
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 6px 13px;
+    border-radius: 20px;
+}
+
+.price-card h3 {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.price {
+    font-size: 36px;
+    color: var(--primary);
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.price small {
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--text);
+}
+
+.price-card > p {
+    font-size: 12px;
+    color: var(--text);
+    margin-bottom: 25px;
+}
+
+.price-card ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.price-card li {
+    font-size: 12px;
+    color: var(--text);
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.price-card li::before {
+    content: "✓";
+    color: #239c60;
+    font-weight: 800;
+    margin-right: 9px;
+}
+
+.price-card .btn {
+    width: 100%;
+}
+
+.pricing-note {
+    text-align: center;
+    font-size: 11px;
+    color: var(--text);
+    margin-top: 30px;
+}
+
+
+/* ABOUT */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-content h2 {
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.3;
+    margin-top: 20px;
+}
+
+.about-content p {
+    font-size: 14px;
+    color: var(--text);
+    margin-bottom: 17px;
+}
+
+
+/* CONTACT */
+
+.contact-section {
+    background: var(--light);
+}
+
+.contact-box {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 45px;
+    max-width: 950px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    outline: none;
+    background: #fbfcff;
+    color: var(--dark);
+    font-size: 13px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(23, 105, 224, 0.08);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.contact-box form button {
+    width: 100%;
+}
+
+.contact-info {
+    padding: 25px;
+    background: var(--secondary);
+    border-radius: 10px;
+}
+
+.contact-info h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    font-size: 13px;
+    color: var(--text);
+    margin-bottom: 25px;
+}
+
+.whatsapp-btn {
+    width: 100%;
+    background: #20a968;
+    color: white;
+}
+
+.whatsapp-btn:hover {
+    background: #168954;
+}
+
+.contact-security {
+    font-size: 11px;
+    color: var(--text);
+    margin-top: 30px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    padding: 50px 0 25px;
+    text-align: center;
+    background: #10213d;
+    color: white;
+}
+
+.footer-logo {
+    color: white;
+}
+
+.footer > .container > p {
+    font-size: 12px;
+    color: #b8c7dc;
+    margin-top: 13px;
+}
+
+.footer-line {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.15);
+    margin: 30px 0 20px;
+}
+
+.footer .copyright {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .hero-content {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 25px;
+    }
+
+    .service-grid,
+    .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-box {
+        gap: 25px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .navbar {
+        min-height: 68px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 17px;
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 8px;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+        letter-spacing: -1.5px;
+    }
+
+    .hero-text > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        margin-top: 25px;
+    }
+
+    .security-card {
+        width: 290px;
+    }
+
+    .service-grid,
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .contact-box {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .price-card {
+        padding: 28px 20px;
+    }
+
+}
+
+</style>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="#" class="logo">
+                ALONG<span>DIGITAL</span>
+            </a>
+
+            <button class="menu-btn" id="menuBtn">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+
+                <a href="#home">Home</a>
+
+                <a href="#services">Services</a>
+
+                <a href="#pricing">Pricing</a>
+
+                <a href="#about">About</a>
+
+                <a href="#contact" class="nav-contact">
+                    Contact Us
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <span class="hero-tag">
+                    PROFESSIONAL CYBERSECURITY SERVICES
+                </span>
+
+                <h1>
+                    Secure Your
+                    <span>Digital World.</span>
+                </h1>
+
+                <p>
+                    Professional cybersecurity solutions,
+                    ethical hacking and security assessments
+                    to help protect your digital assets.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#services" class="btn primary-btn">
+                        Explore Services
+                    </a>
+
+                    <a href="#contact" class="btn secondary-btn">
+                        Get Consultation
+                    </a>
+
+                </div>
+
+                <div class="hero-note">
+                    Authorized Security Testing Only
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="security-card">
+
+                    <div class="shield-icon">
+                        🛡️
+                    </div>
+
+                    <h2>Digital Security</h2>
+
+                    <p>
+                        Protection Starts Here
+                    </p>
+
+                    <div class="security-line"></div>
+
+                    <div class="security-status">
+                        <span class="status-dot"></span>
+                        Security First
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES -->
+
+    <section class="section" id="services">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>WHAT WE OFFER</span>
+
+                <h2>Our Security Services</h2>
+
+                <p>
+                    Smart and reliable cybersecurity
+                    solutions for your digital presence.
+                </p>
+
+            </div>
+
+
+            <div class="service-grid">
+
+                <div class="service-card">
+
+                    <div class="service-icon">🔐</div>
+
+                    <h3>Account Security Audit</h3>
+
+                    <p>
+                        Security assessment and protection
+                        guidance for social media accounts.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">📱</div>
+
+                    <h3>Social Media Security</h3>
+
+                    <p>
+                        Facebook and Instagram privacy,
+                        security and account protection.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">🌐</div>
+
+                    <h3>Google Account Security</h3>
+
+                    <p>
+                        Google account security reviews,
+                        recovery guidance and protection.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">💻</div>
+
+                    <h3>Website Security Audit</h3>
+
+                    <p>
+                        Authorized website vulnerability
+                        assessments and security reports.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">🛡️</div>
+
+                    <h3>Ethical Hacking</h3>
+
+                    <p>
+                        Authorized security testing within
+                        an agreed scope and permission.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">📋</div>
+
+                    <h3>Security Consultation</h3>
+
+                    <p>
+                        Expert guidance for improving
+                        your online security.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRICING -->
+
+    <section class="section pricing-section" id="pricing">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>TRANSPARENT PRICING</span>
+
+                <h2>Our Service Pricing</h2>
+
+                <p>
+                    Choose a security service according
+                    to your requirements.
+                </p>
+
+            </div>
+
+
+            <div class="pricing-grid">
+
+                <div class="price-card">
+
+                    <h3>Social Security</h3>
+
+                    <div class="price">
+                        ₹299
+                        <small>/ starting</small>
+                    </div>
+
+                    <p>Account Security Checkup</p>
+
+                    <ul>
+                        <li>Facebook Security Review</li>
+                        <li>Instagram Security Review</li>
+                        <li>Privacy Guidance</li>
+                        <li>Security Recommendations</li>
+                    </ul>
+
+                    <a href="#contact" class="btn secondary-btn">
+                        Enquire Now
+                    </a>
+
+                </div>
+
+
+                <div class="price-card featured">
+
+                    <span class="popular-tag">
+                        POPULAR
+                    </span>
+
+                    <h3>Google Security</h3>
+
+                    <div class="price">
+                        ₹399
+                        <small>/ starting</small>
+                    </div>
+
+                    <p>Google Account Security Checkup</p>
+
+                    <ul>
+                        <li>Security Settings Review</li>
+                        <li>Recovery Guidance</li>
+                        <li>Privacy Recommendations</li>
+                        <li>Account Protection Guidance</li>
+                    </ul>
+
+                    <a href="#contact" class="btn primary-btn">
+                        Enquire Now
+                    </a>
+
+                </div>
+
+
+                <div class="price-card">
+
+                    <h3>Website Audit</h3>
+
+                    <div class="price">
+                        ₹999
+                        <small>/ starting</small>
+                    </div>
+
+                    <p>Website Security Assessment</p>
+
+                    <ul>
+                        <li>Authorized Security Audit</li>
+                        <li>Basic Vulnerability Review</li>
+                        <li>Security Report</li>
+                        <li>Improvement Suggestions</li>
+                    </ul>
+
+                    <a href="#contact" class="btn secondary-btn">
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </div>
+
+            <p class="pricing-note">
+                Prices are indicative. Final pricing depends on
+                scope and requirements. All testing requires
+                proper authorization. No unauthorized account
+                access or hacking services are offered.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="section" id="about">
+
+        <div class="container about-content">
+
+            <div>
+
+                <span class="about-tag">
+                    ABOUT ALONG DIGITAL
+                </span>
+
+                <h2>
+                    Building a Safer
+                    Digital Environment.
+                </h2>
+
+            </div>
+
+            <div>
+
+                <p>
+                    Along Digital focuses on cybersecurity
+                    awareness, ethical security assessments
+                    and digital protection services.
+                </p>
+
+                <p>
+                    Our approach is based on transparency,
+                    authorization and responsible security
+                    practices.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="section contact-section" id="contact">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>GET IN TOUCH</span>
+
+                <h2>Let's Secure Your Digital World</h2>
+
+                <p>
+                    Tell us what security service you need.
+                </p>
+
+            </div>
+
+
+            <div class="contact-box">
+
+                <form id="contactForm">
+
+                    <div class="form-group">
+
+                        <label for="name">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="service">Select Service</label>
+
+                        <select id="service" required>
+
+                            <option value="">
+                                Choose a service
+                            </option>
+
+                            <option>Social Media Security</option>
+
+                            <option>Google Account Security</option>
+
+                            <option>Website Security Audit</option>
+
+                            <option>Ethical Hacking Assessment</option>
+
+                            <option>Security Consultation</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">Message</label>
+
+                        <textarea
+                            id="message"
+                            placeholder="Describe your requirements"
+                            rows="5"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="btn primary-btn">
+                        Submit Enquiry
+                    </button>
+
+                </form>
+
+
+                <div class="contact-info">
+
+                    <h3>Contact Along Digital</h3>
+
+                    <p>
+                        Have a question? Connect with us
+                        through WhatsApp.
+                    </p>
+
+                    <a href="#" id="whatsappLink" class="btn whatsapp-btn">
+                        WhatsApp Us
+                    </a>
+
+                    <div class="contact-security">
+                        Your security matters to us.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <a href="#" class="logo footer-logo">
+                ALONG<span>DIGITAL</span>
+            </a>
+
+            <p>
+                Professional Cybersecurity & Ethical
+                Security Services.
+            </p>
+
+            <div class="footer-line"></div>
+
+            <p class="copyright">
+                © 2026 ALONG DIGITAL. ALL RIGHTS RESERVED.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script >
+
+// =====================================
+// ALONG DIGITAL
+// CYBERSECURITY WEBSITE
+// MAIN JAVASCRIPT
+// =====================================
+
+
+// 1. WHATSAPP CONFIGURATION
+
+const WHATSAPP_NUMBER = "919540823706";
+
+
+// 2. MOBILE NAVIGATION
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function () {
+
+    navLinks.classList.toggle("active");
+
+});
+
+
+// Close menu after clicking a link
+
+document.querySelectorAll(".nav-links a").forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+        navLinks.classList.remove("active");
+
+    });
+
+});
+
+
+// 3. WHATSAPP BUTTON
+
+const whatsappLink = document.getElementById("whatsappLink");
+
+whatsappLink.addEventListener("click", function (event) {
+
+    event.preventDefault();
+
+    const message = encodeURIComponent(
+        "Hello Along Digital, I want to enquire about your cybersecurity services."
+    );
+
+    const url =
+        "https://wa.me/" +
+        WHATSAPP_NUMBER +
+        "?text=" +
+        message;
+
+    if (!/^91\d{10}$/.test(WHATSAPP_NUMBER)) {
+
+        alert("Please configure your WhatsApp number in script.js first.");
+
+        return;
+
+    }
+
+    window.open(url, "_blank");
+
+});
+
+
+// 4. CONTACT FORM
+
+const contactForm = document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", function (event) {
+
+    event.preventDefault();
+
+    const name =
+        document.getElementById("name").value.trim();
+
+    const email =
+        document.getElementById("email").value.trim();
+
+    const service =
+        document.getElementById("service").value;
+
+    const message =
+        document.getElementById("message").value.trim();
+
+
+    if (!name || !email || !service || !message) {
+
+        alert("Please fill in all fields.");
+
+        return;
+
+    }
+
+
+    const emailPattern =
+        /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(email)) {
+
+        alert("Please enter a valid email address.");
+
+        return;
+
+    }
+
+
+    const whatsappMessage =
+
+        "New Enquiry - Along Digital\n\n" +
+
+        "Name: " + name + "\n" +
+
+        "Email: " + email + "\n" +
+
+        "Service: " + service + "\n" +
+
+        "Message: " + message;
+
+
+    if (!/^91\d{10}$/.test(WHATSAPP_NUMBER)) {
+
+        alert(
+            "Contact form is ready. Configure your WhatsApp number to send enquiries."
+        );
+
+        return;
+
+    }
+
+
+    const whatsappURL =
+
+        "https://wa.me/" +
+
+        WHATSAPP_NUMBER +
+
+        "?text=" +
+
+        encodeURIComponent(whatsappMessage);
+
+
+    window.open(whatsappURL, "_blank");
+
+});
+
+
+// 5. CURRENT YEAR
+
+const copyright =
+    document.querySelector(".copyright");
+
+if (copyright) {
+
+    copyright.textContent =
+        "© " + new Date().getFullYear() +
+        " ALONG DIGITAL. ALL RIGHTS RESERVED.";
+
+}
+
+
+// =====================================
+// END OF SCRIPT
+// =====================================
+
+</script>
+
+</body>
+
+</html>
